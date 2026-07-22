@@ -87,9 +87,7 @@
 
 ###
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/snake-output/snake.svg" alt="Snake animation" />
-
-###
+<br clear="both">
 
 <div data-importer="border">
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&text=Shahid%20Bagwan&fontSize=40&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=-8&stroke=FFFFFF&strokeWidth=1.5&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
@@ -100,5 +98,13 @@
 <br clear="both">
 
 <p data-importer="text" align="left">I'm Shahid Bagwan. A passionate and creative web developer focused on building modern, responsive, and user-friendly websites. I specialize in HTML, CSS, JavaScript, and frameworks like React, with a strong eye for detail and clean, efficient code. Whether it's a landing page, a portfolio, or a full web app — I love turning ideas into interactive, functional experiences. ✨ I care deeply about creating intuitive user interfaces and seamless digital experiences. My goal is to blend design and functionality in a way that makes websites not just look good, but work flawlessly. 🚀 I'm always learning new tools and techniques to stay up to date in the fast-moving world of web development. Right now, I'm exploring Tailwind CSS, Next.js, and UI/UX design principles. 🎯 If you're looking for someone who’s motivated, detail-oriented, and excited to build cool things — you're in the right place!</p>
+
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
 
 ###
