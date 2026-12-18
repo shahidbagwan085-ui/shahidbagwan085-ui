@@ -1,150 +1,147 @@
-# 👋 Hey, I'm Shahid Bagwan!
+# Hi, I'm Shahid Bagwan 👋
 
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SHAHID%20BAGWAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Developer&descAlignY=58&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=SHAHID%20BAGWAN\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Developer\&descAlignY=58\&descSize=18\&animation=fadeIn)" width="100%"/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Student;Full+Stack+Java+Developer+in+Progress;Exploring+Generative+AI+%26+Agentic+AI;Building+Projects+%26+Solving+Problems;Turning+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=AI+%26+Data+Science+Student;Full+Stack+Java+Developer+in+Progress;Exploring+Generative+AI+%26+Agentic+AI;Building+Projects+%26+Solving+Problems;Turning+Ideas+Into+Reality+%F0%9F%9A%80)" alt="Typing SVG"/>
-
-\<br/>
-
-
-
-\
-
-
-\</div>
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=220&amp;section=header&amp;text=SHAHID%20BAGWAN&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=AI%20%26%20Data%20Science%20Student%20%7C%20Developer&amp;descAlignY=58&amp;descSize=18&amp;animation=fadeIn"
+    alt="Shahid Bagwan — AI and Data Science student and developer"
+    width="100%"
+  />
+  <br />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AI+%26+Data+Science+Student;Exploring+Generative+AI+%26+Agentic+AI;Building+Projects+%26+Solving+Problems"
+    alt="AI and Data Science student exploring AI and building projects"
+  />
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-```yaml
-name: Shahid Bagwan
-education: B.Tech - Artificial Intelligence & Data Science
-college: DKTE Society's Textile & Engineering Institute
-current_year: Third Year (TY)
-interests:
-  - Artificial Intelligence
-  - Agentic AI & Generative AI
-  - Full Stack Development
-  - Software Engineering
-currently_learning:
-  - Advanced Python
-  - LangChain & LLM Applications
-  - AI Agents
-goal: AI Engineer & Full Stack Software Developer
-```
+- 🎓 **Education:** B.Tech in Artificial Intelligence &amp; Data Science
+- 🏫 **College:** DKTE Society's Textile &amp; Engineering Institute
+- 📚 **Year:** Third Year (TY)
+- 💡 **Interests:** AI, Generative AI, Agentic AI, Python, Java, and web development
+- 📖 **Currently learning:** Advanced Python, LangChain, LLM applications, and AI agents
+- 🎯 **Career goal:** AI Engineer &amp; Software Developer
 
-- 🎓 AI & Data Science undergraduate student.
-- 💻 Interested in building intelligent applications and modern web solutions.
-- 🤖 Exploring Generative AI, LLMs, Ollama, LangChain and Agentic AI.
-- ☕ Learning Java Full Stack Development.
-- 🚀 Building practical projects and continuously improving my skills.
-- 🎯 Aspiring to become an AI Engineer and Software Developer.
+I enjoy building practical projects, exploring intelligent applications, and continuously improving my software development skills.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Skills &amp; Tools
 
-### 💻 Programming Languages
+### Programming Languages
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript](https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript)" />
-\</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript" alt="Python, Java, C, C++, JavaScript, and TypeScript" />
+</div>
 
-### 🌐 Web Development
+### Web Development
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,angular,nodejs,spring,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,angular,nodejs,spring,bootstrap)" />
-\</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,nodejs,spring,bootstrap" alt="HTML, CSS, JavaScript, React, Angular, Node.js, Spring, and Bootstrap" />
+</div>
 
-### 🤖 AI / Data Science
+### AI &amp; Data Science
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,opencv,tensorflow,sklearn](https://skillicons.dev/icons?i=python,opencv,tensorflow,sklearn)" />
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)"/>
-\</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,opencv,tensorflow,sklearn" alt="Python, OpenCV, TensorFlow, and scikit-learn" />
+  <br />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=chainlink&amp;logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
+</div>
 
-### 🗄️ Database & Backend
+### Database &amp; Backend
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgresql,spring,hibernate](https://skillicons.dev/icons?i=mysql,mongodb,postgresql,spring,hibernate)" />
-\</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,spring,hibernate" alt="MySQL, MongoDB, PostgreSQL, Spring, and Hibernate" />
+</div>
 
-### ⚙️ Development Tools
+### Development Tools
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,docker,arduino,postman,anaconda](https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,docker,arduino,postman,anaconda)" />
-\</p>
-
----
-
-## 🚀 Featured Projects
-
-| Project         | Description                                                    |
-| --------------- | -------------------------------------------------------------- |
-| 🩸 Rakt Dhara   | Blood bank and donor management platform                       |
-| 🧠 NeuroScanX   | AI-powered X-ray analysis platform                             |
-| 🚗 CrashSense   | IoT-based accident detection and alert system                  |
-| 🎥 FitFlow AI   | AI-powered athlete assessment platform                         |
-| 👁️ CodeVision  | Visualize Python code from handwritten code images             |
-| 🌍 Journey Next | AI-powered travel planning platform                            |
-| 💳 SonicPay     | Offline digital payment concept using ultrasonic communication |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,docker,arduino,postman,anaconda" alt="Git, GitHub, VS Code, IntelliJ IDEA, Eclipse, Docker, Arduino, Postman, and Anaconda" />
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## Featured Projects
 
-\<div align="center">
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=shahidbagwan085-ui&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=shahidbagwan085-ui\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shahidbagwan085-ui&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shahidbagwan085-ui\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=shahidbagwan085-ui&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shahidbagwan085-ui\&theme=tokyonight\&hide_border=true)" width="65%"/>
-
-\</div>
+| Project | Description |
+| --- | --- |
+| 🩸 **Rakt Dhara** | Blood bank and donor management platform |
+| 🧠 **NeuroScanX** | AI-powered X-ray analysis platform |
+| 🚗 **CrashSense** | IoT-based accident detection and alert system |
+| 🎥 **FitFlow AI** | AI-powered athlete assessment platform |
+| 👁️ **CodeVision** | Visualize Python code from handwritten code images |
+| 🌍 **Journey Next** | AI-powered travel planning platform |
+| 💳 **SonicPay** | Offline digital payment concept using ultrasonic communication |
 
 ---
 
-## 🐍 Contribution Activity
+## GitHub Statistics
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/output/snake.svg](https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/output/snake.svg)" alt="Snake animation" width="100%"/>
-
-\</div>
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=shahidbagwan085-ui&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true"
+    alt="GitHub statistics for shahidbagwan085-ui"
+    width="100%"
+  />
+  <br />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidbagwan085-ui&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true"
+    alt="Most used languages for shahidbagwan085-ui"
+    width="100%"
+  />
+  <br />
+  <img
+    src="https://streak-stats.demolab.com?user=shahidbagwan085-ui&amp;theme=tokyonight&amp;hide_border=true"
+    alt="GitHub contribution streak for shahidbagwan085-ui"
+    width="100%"
+  />
+</div>
 
 ---
 
-## 🎯 Current Focus
+## Contribution Activity
 
-- Building AI-powered applications.
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/output/snake.svg"
+    alt="GitHub contribution snake animation"
+    width="100%"
+  />
+</div>
+
+---
+
+## Current Focus
+
+- Building AI-powered applications and real-world projects.
 - Exploring Agentic AI and autonomous AI agents.
-- Learning Java Full Stack Development.
-- Improving problem-solving and DSA skills.
-- Developing real-world projects.
+- Learning Java full-stack development.
+- Improving problem-solving and data structures and algorithms (DSA) skills.
 
 ---
 
-## 🤝 Let's Connect!
+## Let's Connect
 
-\<div align="center">
-
-**"Code. Create. Innovate. Repeat."**
-
-I'm always interested in learning, collaborating, and building something meaningful.
-
-\<a href="[https://www.linkedin.com/in/shahid-bagwan-54851332a/](https://www.linkedin.com/in/shahid-bagwan-54851332a/)"> \<img src="[https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="mailto\:shahidfarukbagwan\@gmail.com"> \<img src="[https://img.shields.io/badge/Drop%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Drop%20an%20Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)"/>
-
-\</div>
+<div align="center">
+  <a href="https://www.linkedin.com/in/shahid-bagwan-54851332a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with Shahid on LinkedIn" />
+  </a>
+  <a href="mailto:shahidfarukbagwan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Shahid Bagwan" />
+  </a>
+  <br />
+  <br />
+  <strong>Code. Create. Innovate. Repeat.</strong>
+  <br />
+  I'm always interested in learning, collaborating, and building something meaningful.
+  <br />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=120&amp;section=footer"
+    alt=""
+    width="100%"
+  />
+</div>
