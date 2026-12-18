@@ -1,110 +1,150 @@
-<h1 data-importer="text" align="center">Hey 👋 What's up?</h1>
+# 👋 Hey, I'm Shahid Bagwan!
 
-###
+\<div align="center">
 
-<br clear="both">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SHAHID%20BAGWAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Developer&descAlignY=58&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=SHAHID%20BAGWAN\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Developer\&descAlignY=58\&descSize=18\&animation=fadeIn)" width="100%"/>
 
-<h2 data-importer="text" align="center">My name is Shahid Bagwan...</h2>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Student;Full+Stack+Java+Developer+in+Progress;Exploring+Generative+AI+%26+Agentic+AI;Building+Projects+%26+Solving+Problems;Turning+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=AI+%26+Data+Science+Student;Full+Stack+Java+Developer+in+Progress;Exploring+Generative+AI+%26+Agentic+AI;Building+Projects+%26+Solving+Problems;Turning+Ideas+Into+Reality+%F0%9F%9A%80)" alt="Typing SVG"/>
 
-###
+\<br/>
 
-<h2 data-importer="text" align="left">About me</h2>
 
-###
 
-<p data-importer="text" align="left">🎓 AI & Data Science Student<br>💻 Java | Python | Web Development<br>🚀 Building Projects & Solving Problems<br>📚 Currently Learning Full Stack Java Development<br>🎯 Goal: Become a Skilled Software Engineer & AI Developer</p>
+\
 
-###
 
-<h2 data-importer="text" align="left">I code with</h2>
+\</div>
 
-###
+---
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="windows8 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tomcat/tomcat-original.svg" height="40" alt="tomcat logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/moodle/moodle-original.svg" height="40" alt="moodle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
-</div>
+## 👨‍💻 About Me
 
-###
+```yaml
+name: Shahid Bagwan
+education: B.Tech - Artificial Intelligence & Data Science
+college: DKTE Society's Textile & Engineering Institute
+current_year: Third Year (TY)
+interests:
+  - Artificial Intelligence
+  - Agentic AI & Generative AI
+  - Full Stack Development
+  - Software Engineering
+currently_learning:
+  - Advanced Python
+  - LangChain & LLM Applications
+  - AI Agents
+goal: AI Engineer & Full Stack Software Developer
+```
 
-<div data-importer="socials" align="left">
-  <a href="https://www.linkedin.com/in/shahid-bagwan-54851332a/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://x.com/Shahid_5558" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  <a href="https://shahidfarukbagwan@gmail.com/shahidfarukbagwan" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-</div>
+- 🎓 AI & Data Science undergraduate student.
+- 💻 Interested in building intelligent applications and modern web solutions.
+- 🤖 Exploring Generative AI, LLMs, Ollama, LangChain and Agentic AI.
+- ☕ Learning Java Full Stack Development.
+- 🚀 Building practical projects and continuously improving my skills.
+- 🎯 Aspiring to become an AI Engineer and Software Developer.
 
-###
+---
 
-<br clear="both">
+## 🛠️ Tech Stack & Tools
 
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&text=Shahid%20Bagwan&fontSize=40&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=-8&stroke=FFFFFF&strokeWidth=1.5&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
-</div>
+### 💻 Programming Languages
 
-###
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript](https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript)" />
+\</p>
 
-<br clear="both">
+### 🌐 Web Development
 
-<p data-importer="text" align="left">I'm Shahid Bagwan. A passionate and creative web developer focused on building modern, responsive, and user-friendly websites. I specialize in HTML, CSS, JavaScript, and frameworks like React, with a strong eye for detail and clean, efficient code. Whether it's a landing page, a portfolio, or a full web app — I love turning ideas into interactive, functional experiences. ✨ I care deeply about creating intuitive user interfaces and seamless digital experiences. My goal is to blend design and functionality in a way that makes websites not just look good, but work flawlessly. 🚀 I'm always learning new tools and techniques to stay up to date in the fast-moving world of web development. Right now, I'm exploring Tailwind CSS, Next.js, and UI/UX design principles. 🎯 If you're looking for someone who’s motivated, detail-oriented, and excited to build cool things — you're in the right place!</p>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,angular,nodejs,spring,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,angular,nodejs,spring,bootstrap)" />
+\</p>
 
-###
+### 🤖 AI / Data Science
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=python,opencv,tensorflow,sklearn](https://skillicons.dev/icons?i=python,opencv,tensorflow,sklearn)" />
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)"/>
+\</p>
 
-###
+### 🗄️ Database & Backend
+
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgresql,spring,hibernate](https://skillicons.dev/icons?i=mysql,mongodb,postgresql,spring,hibernate)" />
+\</p>
+
+### ⚙️ Development Tools
+
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,docker,arduino,postman,anaconda](https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,docker,arduino,postman,anaconda)" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project         | Description                                                    |
+| --------------- | -------------------------------------------------------------- |
+| 🩸 Rakt Dhara   | Blood bank and donor management platform                       |
+| 🧠 NeuroScanX   | AI-powered X-ray analysis platform                             |
+| 🚗 CrashSense   | IoT-based accident detection and alert system                  |
+| 🎥 FitFlow AI   | AI-powered athlete assessment platform                         |
+| 👁️ CodeVision  | Visualize Python code from handwritten code images             |
+| 🌍 Journey Next | AI-powered travel planning platform                            |
+| 💳 SonicPay     | Offline digital payment concept using ultrasonic communication |
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=shahidbagwan085-ui&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=shahidbagwan085-ui\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shahidbagwan085-ui&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shahidbagwan085-ui\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=shahidbagwan085-ui&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shahidbagwan085-ui\&theme=tokyonight\&hide_border=true)" width="65%"/>
+
+\</div>
+
+---
+
+## 🐍 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/output/snake.svg](https://raw.githubusercontent.com/shahidbagwan085-ui/shahidbagwan085-ui/output/snake.svg)" alt="Snake animation" width="100%"/>
+
+\</div>
+
+---
+
+## 🎯 Current Focus
+
+- Building AI-powered applications.
+- Exploring Agentic AI and autonomous AI agents.
+- Learning Java Full Stack Development.
+- Improving problem-solving and DSA skills.
+- Developing real-world projects.
+
+---
+
+## 🤝 Let's Connect!
+
+\<div align="center">
+
+**"Code. Create. Innovate. Repeat."**
+
+I'm always interested in learning, collaborating, and building something meaningful.
+
+\<a href="[https://www.linkedin.com/in/shahid-bagwan-54851332a/](https://www.linkedin.com/in/shahid-bagwan-54851332a/)"> \<img src="[https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="mailto\:shahidfarukbagwan\@gmail.com"> \<img src="[https://img.shields.io/badge/Drop%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Drop%20an%20Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)"/>
+
+\</div>
