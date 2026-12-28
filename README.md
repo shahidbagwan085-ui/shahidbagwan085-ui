@@ -79,19 +79,34 @@ I enjoy building practical projects, exploring intelligent applications, and con
 
 ---
 
+
 ## GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahidbagwan085-ui&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;card_width=350"
-    alt="GitHub statistics for shahidbagwan085-ui" width="350" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidbagwan085-ui&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=350"
-    alt="Most used languages for shahidbagwan085-ui" width="350" />
+
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=shahidbagwan085-ui&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;card_width=350"
+    alt="GitHub Statistics"
+    width="48%"
+    height="160"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=shahidbagwan085-ui&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=350"
+    alt="Most Used Languages"
+    width="48%"
+    height="160"
+  />
+
   <br />
-  <img src="https://streak-stats.demolab.com?user=shahidbagwan085-ui&amp;theme=tokyonight&amp;hide_border=true"
-    alt="GitHub contribution streak for shahidbagwan085-ui" width="480" />
+
+  <img
+    src="https://streak-stats.demolab.com?user=shahidbagwan085-ui&amp;theme=tokyonight&amp;hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="500"
+  />
+
 </div>
 
----
 
 ## Contribution Activity
 
