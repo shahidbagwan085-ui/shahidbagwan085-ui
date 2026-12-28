@@ -2,11 +2,12 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=220&amp;section=header&amp;text=SHAHID%20BAGWAN&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=AI%20%26%20Data%20Science%20Student%20%7C%20Developer&amp;descAlignY=58&amp;descSize=18&amp;animation=fadeIn"
-    alt="Shahid Bagwan — AI and Data Science student and developer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=150&section=header&text=SHAHID%20BAGWAN&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20Data%20Science%20Student%20-%20Developer&descAlignY=60&descSize=14"
+    alt="Shahid Bagwan - AI and Data Science Developer"
     width="100%"
   />
   <br />
+
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=AI+%26+Data+Science+Student;Exploring+Generative+AI+%26+Agentic+AI;Building+Projects+%26+Solving+Problems"
     alt="AI and Data Science student exploring AI and building projects"
